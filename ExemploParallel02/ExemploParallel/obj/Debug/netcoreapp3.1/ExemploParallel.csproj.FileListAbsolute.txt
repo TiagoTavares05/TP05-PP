@@ -1,0 +1,126 @@
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12\ExemploParallel\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel01\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\FederalGrupoEstudo\Aula01\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim02Aula12 noite\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2022\SegundoSemestre\SantaLinguagem\Bim02Aula19\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2023\SegundoSemestre\SantaLinguagem\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\SegundoSemestre\SantaPraticaProgramacao\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\unisanta\Desktop\Bim01Aula05\Parte I\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.exe
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.deps.json
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.json
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.runtimeconfig.dev.json
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\bin\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.AssemblyReference.cache
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfoInputs.cache
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.AssemblyInfo.cs
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.dll
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.pdb
+C:\Users\unisanta\Desktop\ExemploParallel02\ExemploParallel\obj\Debug\netcoreapp3.1\ExemploParallel.genruntimeconfig.cache

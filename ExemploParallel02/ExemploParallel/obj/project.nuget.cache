@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "lHSNIYtGv6J93cCiEAYoDirC9zLW/z4A78NmDCUmd248a+/ECcAbyS9o1c4KJqWxxc2L//XOPqZ7MBR/E4dbDQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\unisanta\\Desktop\\tp05\\ExemploParallel02\\ExemploParallel\\ExemploParallel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\unisanta\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.22\\microsoft.netcore.app.host.win-x64.3.1.22.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\3.1.0\\microsoft.windowsdesktop.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\microsoft.netcore.app.ref\\3.1.0\\microsoft.netcore.app.ref.3.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
